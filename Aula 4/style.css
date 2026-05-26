@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0; /*isso aqui e pra tudo ficar certinho la em cima*/
+    box-sizing: border-box;
+}
+#header {
+    background-color: rgb(165, 9, 9);
+    font-family: Georgia;
+    font-size: 4px;
+    width: 100%;
+    height: 180px;
+    background-image: url("logo.jpg");
+    background-repeat: no-repeat; /* pra nao repetir a foto*/
+    background-size: 300px;
+    background-position: center; /* coloca a posiçao da logo no meio*/
+    
+}
+#corpo {
+    width: 600%;
+    min-height: 500px;
+    display: inline-flex;
+    flex-direction: column; /* FRASE EM CIMA, BOTÕES EMBAIXO */
+    align-items: center;    /* Centraliza tudo horizontalmente */
+    justify-content: center;  
+    gap: 20px;
+    padding: 20px;
+}
+
+#fundo {
+    width: 100%;
+    height: 600px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+#botao {
+    display: flex;
+    flex-direction: row;   
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.foto {
+    width: 500px;           /* Tamanho da frase 'Bateu a fome' */
+    height: auto;
+    display: block;
+}
+
+#botao img { 
+    width: 200px; 
+    height: 200px; /* Forcei uma altura igual */
+    object-fit: cover; /* Garante que a foto não amasse */
+}
+
+
+#corpo {
+    display: flex;          /*deixa os itens lado a lado */
+    flex-direction: column;    /* Garante que fiquem em linha (horizontal) */
+    justify-content: center; /* Centraliza o grupo todo no meio da tela */
+    align-items: center;    /* Alinha a altura delas pelo meio */
+    gap: 20px;              /* Cria um espaço entre as fotos */
+    width: 100%;
+    min-height: 400px;
+    padding: 20px;           
+}
+
+#corpo img {
+    width: 500px;             /* Ajusta o tamanho para caberem 3 na mesma linha */
+    max-width: 300px;       /* Não deixa elas ficarem gigantes em telas grandes */
+    height: auto;           /* Mantém a proporção sem amassar a imagem */
+    border-radius: 10px;    /*DEIXA AS BORDAS REDONDAS*/
+}
+
+.descricao-local {
+    width: 80%; /*nao deixa as bordas encostarem na tela*/
+    margin: 1% auto; /* centraliza e deixaa distancia legal em cima e em baixo */
+    text-align: center;
+
+}
+.descricao-local h2 {
+    font-family: 'Impact', sans-serif; /* Usando a mesma do seu footer para combinar */
+    color: #a50909;       
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.descricao-local p {
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    color: #333;           /* Um cinza escuro */
+    max-width: 800px;      /* Limita o comprimento do texto */
+    margin: 0 auto;        /* parágrafo fique no meio */
+}
+.textospizzaria {
+    display: flex;          /* deixa lado a lado */
+    justify-content: center; /* centraliza */
+    gap: 40px;              /* espaço entre pizzas */
+}
+
+.pizza {
+    text-align: center;
+}
+
+.pizza img {
+    width: 250px;
+    height: auto;
+}
+
+#footer {
+    background-color: rgb(165, 9, 9);
+    font-family: Impact; 
+    font-size: 2px;
+    width: 100%;
+    height: 200px;
+}

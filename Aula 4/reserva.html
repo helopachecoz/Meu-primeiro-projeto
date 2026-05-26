@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Pizzaria</title>
+    <style>
+        body {
+            background-color: #FFF5EE;
+            margin: 0;
+            padding: 20px;
+            font-family: sans-serif;
+        }
+        .container {
+            width: 100%;
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .campo-grupo {
+            margin-bottom: 15px;
+        }
+        /* Estilo simples para os botões */
+        .botao-pizza {
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            background-color: #5f0000;
+            color: white;
+            border: none;
+            border-radius: 7%;
+            margin: 8px;
+        }
+        .botao-pizza:hover {
+            background-color: #CD3333;
+        }
+        select, input[type="text"], input[type="number"], input[type="email"], input[type="date"] {
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <p>
+            <font size="7" color="#8B0000"><b><i>RESERVE SUA MESA JÁ!!</i></b></font>
+        </p>
+
+        <hr color="#8B0000">
+
+        <form name="formulario" method="post" action="">
+            
+            <p>
+                <font size="6" color="#CD3333"><b><i>Suas informações:</i></b></font>
+            </p>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ Nome </font>
+                <input type="text" name="nome" size="40">
+            </div>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ Endereço </font>
+                <input type="text" name="endereco" size="40">
+            </div>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ RG </font>
+                <input type="number" name="rg">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A"> → CEP </font>
+                <input type="number" name="cep">
+            </div>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ E-mail </font>
+                <input type="email" name="email" size="30">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A"> → Telefone </font>
+                <input type="number" name="telefone">
+            </div>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ Estado </font>
+                <select name="estado">
+                    <option value="SC">Santa Catarina</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="PR">Paraná</option>
+                </select>
+            </div>
+
+            <p>
+                <font size="6" color="#CD3333"><b><i>Informações do evento:</i></b></font>
+            </p>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ Tipo do evento: </font>
+                <select name="evento">
+                    <option>Formatura</option>
+                    <option>Aniversário</option>
+                    <option>Jantar em família</option>
+                    <option>Casamento</option>
+                </select>
+            </div>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ Deseja surpresa da casa? </font><br>
+                <input type="radio" name="surpresa" value="sim"> sim
+                <input type="radio" name="surpresa" value="nao"> nao
+            </div>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ Adultos: </font>
+                <input type="number" name="adultos" min="1" max="20" value="1">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A"> → Crianças: </font>
+                <input type="number" name="criancas" min="0" max="20" value="0">
+            </div>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ Local da mesa: </font>
+                <input type="text" name="local" size="30" placeholder="ex: perto da janela">
+            </div>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ Tamanho da mesa:</font><br>
+                <input type="radio" name="tamanho" value="P"> Pequena (2-4 pessoas)<br>
+                <input type="radio" name="tamanho" value="M"> Média (4-10 pessoas)<br>
+                <input type="radio" name="tamanho" value="G"> Grande (10+ pessoas)
+            </div>
+
+            <div class="campo-grupo">
+                <font face="Dutch801 XBd BT" size="3" color="#8B1A1A">→ Data do evento: </font>
+                <input type="date" name="data_evento">
+            </div>
+
+            <div class="campo-grupo">
+                <textarea name="comentario" rows="4" cols="50">Preferências adicionais...</textarea>
+            </div>
+
+            <div class="campo-grupo">
+                <input type="submit" value="Enviar Reserva" class="botao-pizza">
+                <input type="reset" value="Limpar" class="botao-pizza">
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
